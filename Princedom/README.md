@@ -1,12 +1,22 @@
 # The Princedom of Una Court
 
-The seventh selectable civilization in the Una Court collection, led by **Trent Steinhauer — Pupil of Two Masters**. Requires Civilization V: Brave New World on Windows and **Community Patch v151**. Start a new game; single player is the supported mode.
+[Civilization roster](../README.md#civilization-roster) · [Installation](../README.md#installation)
+
+<img src="Art/PrincePreview.png" alt="Princedom emblem and in-game icons for Trent Steinhauer, the Fanfic Monument and the two techniques" width="512">
+
+**Trent Steinhauer — Pupil of Two Masters** develops two separate masteries through repeated use. The collection runs on Civilization V: Brave New World on Windows with the Community Patch, and this guide uses v151 as its baseline.
+
+## Unique unit (UU) · Trent Steinhauer
+
+<img src="../docs/civilizations/art/prince-trent.png" alt="Trent Steinhauer icon" width="64">
 
 Trent studies possession under Baby (Dragon Ball GT) and body exchange under Captain Ginyu (Dragon Ball Z). He replaces the opening Warrior and begins at 150% of the installed Warrior's base strength: **12 strength and 2 Movement** with the inspected 8-strength Warrior. The active Warrior's upgrade tables are inherited, rather than hardcoding an upgrade chain. Normal upgrades preserve his identity and abilities. Ordinary Warriors remain trainable through a private, baseline-identical militia class; their displayed name and rules remain Warrior.
 
 **There is one original Trent body. Its death collapses the entire empire**, including before founding a city, after upgrading, or while the enemy controls it. Borrowed bodies are expendable. Trent cannot be retrained, purchased, gifted or disbanded, and cannot upgrade during a technique.
 
-## Techniques
+## Unique ability (UA) · The Pupil of Two Masters
+
+### Techniques
 
 Select Trent on the world map and open **Two Masters**. Choose **Possess** or **Body Swap**. Eligible adjacent units are highlighted in violet; click a target in the panel to activate. Rows explain invalid targets. The panel shows each mastery, next progression level, duration, damage modifier, resistance, cooldown and active effect. Active values are fixed before the successful activation grants its stack, so crossing a threshold improves the *next* use.
 
@@ -41,7 +51,11 @@ Duration is `max(1, floor(standardDuration * multiplier + 0.5))`. For a custom s
 
 If activation occurs on turn **T**, duration **D** expires at the start of Una Court's player turn **T + D**. The activation turn counts as the first active turn, including intervening enemy turns. Cooldown starts immediately and becomes ready on turn **T + C**, where C is the fixed speed cooldown. Absolute turn deadlines prevent duplicate ticks during reloads, other players' turns or repeated events. The display uses those same deadlines. Possession's original body cannot move or initiate attacks while active.
 
-## Fanfic Monument
+<a id="fanfic-monument"></a>
+
+## Unique building (UB) · Fanfic Monument
+
+<img src="../docs/civilizations/art/fanfic-monument.png" alt="Fanfic Monument icon" width="64">
 
 The Fanfic Monument inherits the installed Monument's scalar fields and related tables at mod activation. The inspected BNW + CP v151 baseline is **40 Production, 1 maintenance, +2 Culture**; CP's Monument change corrects its class description and does not change those effects. While either technique is active, each Fanfic Monument city receives one hidden building copying the Monument's intrinsic benefits. It therefore produces **+4 intrinsic Culture** on this baseline.
 
@@ -60,7 +74,7 @@ AI decisions use the same backend as the human panel, search only within two til
 3. Copy the generated **Build/Una Court Civilizations (v 3)** folder into your Civilization V user folder's `MODS` directory. Alternatively, place the repository's registered game files and `UnaCourt.modinfo` together in a mod folder. Avoid activating a second installed copy of the collection.
 4. Enable **The Freehold of Una Court** (the collection's retained mod name), then choose **Trent Steinhauer — Pupil of Two Masters / The Princedom of Una Court** in a **new** game.
 
-The manifest registers the six existing civilizations and the new Princedom, with a CP v151 dependency, ordered database actions, gameplay loader, DDS textures and dedicated UI context. Multiplayer, hotseat and Mac are unsupported. This is an independently organized civilization within the collection, not a second standalone mod that duplicates shared definitions.
+The shared manifest registers all nine civilizations, including the Princedom's ordered database actions, gameplay loader, DDS textures and dedicated UI context. For the espionage-focused civilization with a similar name, see [Phone Stealer](../docs/civilizations/phone-stealer.md).
 
 ## Files, validation and limitations
 
