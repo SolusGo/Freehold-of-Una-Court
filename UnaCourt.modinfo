@@ -2,8 +2,8 @@
 <Mod id="7ec83c11-5853-453c-9ca7-0b2cf85a2a48" version="3">
   <Properties>
     <Name>The Freehold of Una Court</Name>
-    <Teaser>Eight Trent civilizations: possession, loyal companions, serenades, library exile, and phone theft.</Teaser>
-    <Description>Eight Community Patch civilizations: Freehold, Dominion, Ultimate Possession, Soft Kitty Serenader, Library Exile, the espionage-focused Phone Stealer, the Pupil of Two Masters Princedom, and the Wealthy of Una Court.</Description>
+    <Teaser>Nine Trent civilizations with possession, serenades, espionage, and Dinnertime!</Teaser>
+    <Description>Nine Community Patch civilizations: Freehold, Dominion, Ultimate Possession, Soft Kitty Serenader, Library Exile, the espionage-focused Phone Stealer, the Pupil of Two Masters Princedom, the Wealthy of Una Court, and the Sovereign Household of Trent.</Description>
     <Authors>ThatOneYi</Authors>
     <AffectsSavedGames>1</AffectsSavedGames>
     <MinCompatibleSaveVersion>0</MinCompatibleSaveVersion>
@@ -112,6 +112,43 @@
     <File md5="67a11c3ac65596178278d66cbc4d0766" import="1">Art/LibraryExile/SchoolLibrary64.dds</File>
     <File md5="8c979c4ad23c5d24d8c74dc3ff81eaa6" import="1">Art/LibraryExile/SchoolLibrary80.dds</File>
     <File md5="6f6c8de24abe090d9b1990a7304a8be1" import="0">Art/LibraryExile_IconAtlases.xml</File>
+    <File md5="c941d2a99b3e0d95891b0fcaad2ba0d2" import="1">Art/MummysBoy/MummysBoyAbility128.dds</File>
+    <File md5="dbb2c6ac18e827797a3bb743db2a403a" import="1">Art/MummysBoy/MummysBoyAbility256.dds</File>
+    <File md5="6a7277d620955650cb315817ff414335" import="1">Art/MummysBoy/MummysBoyAbility32.dds</File>
+    <File md5="7972c5126a6882e5e8a83ba983420ec0" import="1">Art/MummysBoy/MummysBoyAbility45.dds</File>
+    <File md5="4b3326bfae538082d19bbecd9f45858c" import="1">Art/MummysBoy/MummysBoyAbility64.dds</File>
+    <File md5="3f078972584fe62c4f05fce38fe756b9" import="1">Art/MummysBoy/MummysBoyAbility80.dds</File>
+    <File md5="f36ab8a132e10d5b520a1e4ab898fb03" import="1">Art/MummysBoy/MummysBoyAlpha128.dds</File>
+    <File md5="a54787cf397fd8c5755b13958039a033" import="1">Art/MummysBoy/MummysBoyAlpha16.dds</File>
+    <File md5="a1c3cd5a519d3e3f461b06d026b927ad" import="1">Art/MummysBoy/MummysBoyAlpha24.dds</File>
+    <File md5="4dee1b6ec11ec1cff5fa7d38cbbbc5cf" import="1">Art/MummysBoy/MummysBoyAlpha32.dds</File>
+    <File md5="5551c287528940a1105cf03fbbed051b" import="1">Art/MummysBoy/MummysBoyAlpha45.dds</File>
+    <File md5="5a4f778e71ecca21a41b00505383c8ee" import="1">Art/MummysBoy/MummysBoyAlpha48.dds</File>
+    <File md5="b4291224a01182fc321443cebb7dcc77" import="1">Art/MummysBoy/MummysBoyAlpha64.dds</File>
+    <File md5="66dcefef799f102992dac677c43bcb8c" import="1">Art/MummysBoy/MummysBoyAlpha80.dds</File>
+    <File md5="f72908c1542e049b4076647fbb721bfd" import="0">Art/MummysBoy/MummysBoyAtlases.xml</File>
+    <File md5="3eedc51134b9aaeeac316d9ede0abeaf" import="1">Art/MummysBoy/MummysBoyDawn.dds</File>
+    <File md5="3fd13685e2cd18b70c5c2b1aa9cf7340" import="1">Art/MummysBoy/MummysBoyIcon128.dds</File>
+    <File md5="489a7f28049e7b42c54ab5288bfa59b3" import="1">Art/MummysBoy/MummysBoyIcon256.dds</File>
+    <File md5="784bd27d463f31904aec8c202f89f35f" import="1">Art/MummysBoy/MummysBoyIcon32.dds</File>
+    <File md5="efd1a44bd3489fcc14992147837e194c" import="1">Art/MummysBoy/MummysBoyIcon45.dds</File>
+    <File md5="136b1961a3f995d7f24e8a8ce8d9f218" import="1">Art/MummysBoy/MummysBoyIcon64.dds</File>
+    <File md5="0a86eadd1b521a30c148b0b802ff3d8c" import="1">Art/MummysBoy/MummysBoyIcon80.dds</File>
+    <File md5="8ff22c4f2dda3ec436d6e1723db4e706" import="1">Art/MummysBoy/MummysBoyLeaderScene.dds</File>
+    <File md5="b2afa246f2739da9cd47a20a4704273a" import="1">Art/MummysBoy/MummysBoyLeaderScene.xml</File>
+    <File md5="4ef736cc1058a591f593e653d46f662b" import="1">Art/MummysBoy/MummysBoyMap.dds</File>
+    <File md5="be9cf1cfc6b57071259f9aa4d13bfa34" import="1">Art/MummysBoy/MummysBoyPromotion128.dds</File>
+    <File md5="d2ecb284f7f4c574394bc97e9ace4270" import="1">Art/MummysBoy/MummysBoyPromotion256.dds</File>
+    <File md5="cd14b279769e25f6a907c35776109dc6" import="1">Art/MummysBoy/MummysBoyPromotion32.dds</File>
+    <File md5="78816148285a6a1ac45f027f5eb10332" import="1">Art/MummysBoy/MummysBoyPromotion45.dds</File>
+    <File md5="b727add0a2a73198846f0e391177af6b" import="1">Art/MummysBoy/MummysBoyPromotion64.dds</File>
+    <File md5="147c52d4e79668d4155c39e61a3c2549" import="1">Art/MummysBoy/MummysBoyPromotion80.dds</File>
+    <File md5="7c77e3306dd64f4a02d4deea5fed7189" import="1">Art/MummysBoy/MummysBoyTable128.dds</File>
+    <File md5="36b22e87dd5c7ad75d607a267728726f" import="1">Art/MummysBoy/MummysBoyTable256.dds</File>
+    <File md5="bf52b5e77399970335a8b5f2d6529f55" import="1">Art/MummysBoy/MummysBoyTable32.dds</File>
+    <File md5="513f050776fab1d9c279dd3eee28dbee" import="1">Art/MummysBoy/MummysBoyTable45.dds</File>
+    <File md5="5ede4015dc4393e9a985f88c197c0396" import="1">Art/MummysBoy/MummysBoyTable64.dds</File>
+    <File md5="74989b1232ede37d94c637ffb7147a7f" import="1">Art/MummysBoy/MummysBoyTable80.dds</File>
     <File md5="5897e5a1a72e94f932d06f7892019019" import="1">Art/PhoneStealer/Ability128.dds</File>
     <File md5="6e8f9f41a9b0b537e31adde517e62ba6" import="1">Art/PhoneStealer/Ability256.dds</File>
     <File md5="757f427e01a8bdfe12658a1cc671566e" import="1">Art/PhoneStealer/Ability32.dds</File>
@@ -214,10 +251,10 @@
     <File md5="1692ff9b802ee466451806db8b370d9b" import="1">Art/UltimateTrentLeader/UltimateTrentIcon45.dds</File>
     <File md5="77a7325f1b463441cbecdf27a49113b2" import="1">Art/UltimateTrentLeader/UltimateTrentIcon64.dds</File>
     <File md5="469ae2629b0c173a65964621d5b650d3" import="1">Art/UltimateTrentLeader/UltimateTrentIcon80.dds</File>
-    <File md5="21e4f669c8408e83f8c7994b0f82d792" import="0">Art/Ultimate_IconAtlases.xml</File>
-    <File md5="a991b9fd3a69d9365a09b39e71c222f1" import="0">Art/UnaCourt_CivilizationIconAtlases.xml</File>
-    <File md5="3384930e848f54a2bd5e9a49317548b6" import="0">Art/UnaCourt_IconAtlases.xml</File>
-    <File md5="591482428cc4cbe84966a44c60ada453" import="0">Art/UnaCourt_TrentIconAtlases.xml</File>
+    <File md5="1fff74fec1d00a4b38f45d1e20d65497" import="0">Art/Ultimate_IconAtlases.xml</File>
+    <File md5="f0b4d76df14b60c3e8cc8166358c44d3" import="0">Art/UnaCourt_CivilizationIconAtlases.xml</File>
+    <File md5="25251d1227540cc25ea7d028c6693f41" import="0">Art/UnaCourt_IconAtlases.xml</File>
+    <File md5="11142d84c0d308e79c214bc4fbaa1ee2" import="0">Art/UnaCourt_TrentIconAtlases.xml</File>
     <File md5="f69a9aa5145b0a451e62fa79abc078e6" import="1">Art/WealthyTrent/WealthyAlpha128.dds</File>
     <File md5="d60a0054569f3bd0b03519796ae9b473" import="1">Art/WealthyTrent/WealthyAlpha16.dds</File>
     <File md5="db49ea9450896b89e0b4110c23a5b120" import="1">Art/WealthyTrent/WealthyAlpha24.dds</File>
@@ -250,16 +287,21 @@
     <File md5="f91f4f01aaf6d2b2359b5b89b982e0cb" import="1">Art/WealthyTrent/WealthyPalace64.dds</File>
     <File md5="96478a2d437a1357b5855c8055c5df65" import="1">Art/WealthyTrent/WealthyPalace80.dds</File>
     <File md5="87ba7dabea9e2583f32c0819b404ca5d" import="0">CHANGELOG.md</File>
-    <File md5="6ae6c1bc44417d47c2440e1f2652b12b" import="1">Lua/DominionBodySwap.lua</File>
-    <File md5="4d1280e1bc1f0d6db7f2b288205f4030" import="1">Lua/DominionCore.lua</File>
-    <File md5="2598b7d6ae369cde571c55e5ccf60455" import="1">Lua/TrentLibraryExile_Gameplay.lua</File>
-    <File md5="a230d47102f75f28068a16988dddf407" import="1">Lua/TrentPhoneStealer_Gameplay.lua</File>
-    <File md5="e738ea86986197abb2c8b1d0ec483eee" import="1">Lua/TrentSoftKitty_Gameplay.lua</File>
+    <File md5="a5181e85e26af13731b1a92ccd7c2042" import="1">Lua/DominionBodySwap.lua</File>
+    <File md5="e9a3e2d65d8f79fd49834bd411fdbbdd" import="1">Lua/DominionCore.lua</File>
+    <File md5="4b79ceccd6a2125eec2a66f32def14fc" import="1">Lua/TrentLibraryExile_Gameplay.lua</File>
+    <File md5="6d4616b2c602c53fdef4f19f6bdf1424" import="1">Lua/TrentMummysBoy_AI.lua</File>
+    <File md5="c8dd639319106db5e6947efe0d6eb467" import="1">Lua/TrentMummysBoy_Config.lua</File>
+    <File md5="77bba35bccb823d5101668ffc959fab6" import="1">Lua/TrentMummysBoy_Feast.lua</File>
+    <File md5="344d22a607f11356eb469c454c62c812" import="1">Lua/TrentMummysBoy_Gameplay.lua</File>
+    <File md5="1f07086da6f9fb3003bfc1ca7cddbfab" import="1">Lua/TrentMummysBoy_Recall.lua</File>
+    <File md5="3cb20185401d002714167c6c3ede6c32" import="1">Lua/TrentPhoneStealer_Gameplay.lua</File>
+    <File md5="52c6015e03018727f95ab50bc5327697" import="1">Lua/TrentSoftKitty_Gameplay.lua</File>
     <File md5="e889c6cd23e226013670c5e78173b90c" import="1">Lua/TrentWealthy_Gameplay.lua</File>
-    <File md5="f50bc4ff902adfb7d609cefb3b1bf7b6" import="1">Lua/UltimatePossession.lua</File>
-    <File md5="3690e7384e618da0cf2bc1561e6c2b07" import="1">Lua/UnaCourtCore.lua</File>
-    <File md5="b840d691d3312921596bcbbcb39a12d8" import="0">Lua/UnaCourtLoader.lua</File>
-    <File md5="4cc1068fbe5eaaab0213dcb5941b5e3e" import="1">Lua/UnaCourtPossession.lua</File>
+    <File md5="0be51c84d8c68cde934240d0c93479e7" import="1">Lua/UltimatePossession.lua</File>
+    <File md5="63581906e054916e7e5fbe54fe624fe8" import="1">Lua/UnaCourtCore.lua</File>
+    <File md5="0e3ddc7d3f6b7f08838a7b0028ddf2ad" import="0">Lua/UnaCourtLoader.lua</File>
+    <File md5="a8aba739c25a151c16bbc5a2963fcbad" import="1">Lua/UnaCourtPossession.lua</File>
     <File md5="40885ceec67b5e524a446db6f50aab27" import="1">Princedom/Art/PrinceAlpha128.dds</File>
     <File md5="bba735de15c970ad16a3007305476d2a" import="1">Princedom/Art/PrinceAlpha16.dds</File>
     <File md5="c2ed4a6b369f9497c7ec1f7def649040" import="1">Princedom/Art/PrinceAlpha24.dds</File>
@@ -287,44 +329,49 @@
     <File md5="db48c7e5d8e304d0f2a455adaa52ede9" import="1">Princedom/Art/PrinceLeaderScene.dds</File>
     <File md5="adee792aa80ce4726e700776b5a22123" import="1">Princedom/Art/PrinceLeaderScene.xml</File>
     <File md5="d3076324e2931e9ca27a18fdda87b93c" import="1">Princedom/Art/PrinceMap.dds</File>
-    <File md5="fca6e28bb9d08d5a5e15e310d673458a" import="1">Princedom/Lua/PrinceAI.lua</File>
-    <File md5="16c3d4d5c752a28b38e56603d3c18ef8" import="1">Princedom/Lua/PrinceAbilities.lua</File>
-    <File md5="841c1d6892f8d27dd45ebfc89dfb8a97" import="1">Princedom/Lua/PrinceCombat.lua</File>
-    <File md5="26568fa955fb6156fdfd6ef661754f6f" import="1">Princedom/Lua/PrinceIdentity.lua</File>
-    <File md5="1137500e4d6904fcc59959a1345c6415" import="1">Princedom/Lua/PrinceMain.lua</File>
-    <File md5="93f914c990fbac0bd4e4e4fb41aea2cf" import="1">Princedom/Lua/PrinceRules.lua</File>
-    <File md5="4a48504da6260782c2fb20e8f8a79c43" import="1">Princedom/Lua/PrinceState.lua</File>
+    <File md5="09a0782470d53bd56f87e71252324949" import="1">Princedom/Lua/PrinceAI.lua</File>
+    <File md5="e1c5601c8ba0a77bd42f73b41fbe7e52" import="1">Princedom/Lua/PrinceAbilities.lua</File>
+    <File md5="ec65e66eac3c99d4cbd323841c364c61" import="1">Princedom/Lua/PrinceCombat.lua</File>
+    <File md5="b623ef6e7b7d68623971a637a50356ff" import="1">Princedom/Lua/PrinceIdentity.lua</File>
+    <File md5="6408f8e910f42e4634019167e76faa0f" import="1">Princedom/Lua/PrinceMain.lua</File>
+    <File md5="d5f371510156a54c5a13cb841a30229b" import="1">Princedom/Lua/PrinceRules.lua</File>
+    <File md5="ff595bb1b2a69908f39d92d0481c615a" import="1">Princedom/Lua/PrinceState.lua</File>
     <File md5="172066889b26ed90fe0cd1637d7507ef" import="0">Princedom/SQL/100_Prince_Inherit.sql</File>
-    <File md5="e7909f8e7fcbf26074ba9286e2d71e35" import="0">Princedom/SQL/101_Prince_Core.sql</File>
-    <File md5="831875f803b4340adb6b1f46a037730e" import="0">Princedom/SQL/102_Prince_Text.sql</File>
-    <File md5="dc45e8baeda35a68797749fb4a3ac906" import="0">Princedom/UI/PrincePanel.lua</File>
-    <File md5="74d49aecb424b0e53095edfef58fc3cb" import="0">Princedom/UI/PrincePanel.xml</File>
-    <File md5="fb3dcf47d0a0064fee06d6602fa73bfc" import="0">README.md</File>
-    <File md5="4d71a2fc3ef2672ace5b52054db85d62" import="0">SQL/00_UnaCourt_Core.sql</File>
-    <File md5="0f3f66a7de0bd5864b83e5befe637984" import="0">SQL/10_UnaCourt_Scaling.sql</File>
+    <File md5="c0c1043122d59e40e3fde9f08c842e44" import="0">Princedom/SQL/101_Prince_Core.sql</File>
+    <File md5="86f29fed5352b99d24f5c389beb32bdf" import="0">Princedom/SQL/102_Prince_Text.sql</File>
+    <File md5="4f255621fcd503cf609ec7bb7f7c07e1" import="0">Princedom/UI/PrincePanel.lua</File>
+    <File md5="7b8bf90bb645468f4e5293ae59c45af4" import="0">Princedom/UI/PrincePanel.xml</File>
+    <File md5="4bfa4446d77b8b3ba493fffd3a9aa095" import="0">README.md</File>
+    <File md5="a3cf9ebe9dd1d83ee6c98fe26811c5c3" import="0">SQL/00_UnaCourt_Core.sql</File>
+    <File md5="82c26fed98af8438c54384d140a63445" import="0">SQL/10_UnaCourt_Scaling.sql</File>
     <File md5="985ea7b94994c9da6f7c10bf0d27945d" import="0">SQL/110_Wealthy_Inherit.sql</File>
     <File md5="380bf3fc6c6096f595f1ed978fdd2ce7" import="0">SQL/111_Wealthy_Core.sql</File>
     <File md5="a6324894fefcaf2aac92234cf1bbaa9e" import="0">SQL/112_Wealthy_Text.sql</File>
-    <File md5="e303b0c20454f73b4e75cc8d8e9b2fcf" import="0">SQL/20_UnaCourt_Text.sql</File>
-    <File md5="90b8a6e0d9eb623c27eeff2d3b1f121e" import="0">SQL/30_Dominion_Core.sql</File>
-    <File md5="30e4c3eacb5e20163deecae069b8d4a6" import="0">SQL/40_Dominion_Text.sql</File>
-    <File md5="492cc05db897dedb0e67431f1b08c138" import="0">SQL/50_Ultimate_Core.sql</File>
-    <File md5="ce7e647b3782716ea73715436462cf46" import="0">SQL/60_Ultimate_Text.sql</File>
+    <File md5="dd3e967704614e1e86c11eb6eb9dfd44" import="0">SQL/120_MummysBoy_Inherit.sql</File>
+    <File md5="f45511cd1bb87b70b782dac8c75566fa" import="0">SQL/121_MummysBoy_Core.sql</File>
+    <File md5="3135b77895dd9ed846a1efa4ed38634a" import="0">SQL/122_MummysBoy_Text.sql</File>
+    <File md5="beecdf4f03bb9acefffdf70011d333f4" import="0">SQL/20_UnaCourt_Text.sql</File>
+    <File md5="c80caac430976579420ed6efad3c3d72" import="0">SQL/30_Dominion_Core.sql</File>
+    <File md5="97f6b6c5ea0dc52b3097f5c9d6cd3357" import="0">SQL/40_Dominion_Text.sql</File>
+    <File md5="b359a648fdc4ed044c0bd5caa8723179" import="0">SQL/50_Ultimate_Core.sql</File>
+    <File md5="9c5420f6471bb0be0bd0753bf5ae4da6" import="0">SQL/60_Ultimate_Text.sql</File>
     <File md5="a5bf65b20462bbbe6f5da4bec65b780a" import="0">SQL/70_SoftKitty_Inherit.sql</File>
-    <File md5="1840be98b5a9417ed569b7c9741816ae" import="0">SQL/71_SoftKitty_Core.sql</File>
-    <File md5="3961b1526d33ff39231c1626eb41a16c" import="0">SQL/72_SoftKitty_Text.sql</File>
+    <File md5="ab6cf19f0caec214214159a6fee4821a" import="0">SQL/71_SoftKitty_Core.sql</File>
+    <File md5="cfca106717b52b0594e6c502c5297b81" import="0">SQL/72_SoftKitty_Text.sql</File>
     <File md5="f898c956c22efb4bdd8993050648fe49" import="0">SQL/80_LibraryExile_Inherit.sql</File>
-    <File md5="15a78486095034f690c3ee12d9182446" import="0">SQL/81_LibraryExile_Core.sql</File>
-    <File md5="54fbecf0ddb6f4a76a03f9f6c79ac836" import="0">SQL/82_LibraryExile_Text.sql</File>
+    <File md5="aed1f4eea9f1770dee0de24c41669323" import="0">SQL/81_LibraryExile_Core.sql</File>
+    <File md5="a24f26207523587199c1d4a880e7fff5" import="0">SQL/82_LibraryExile_Text.sql</File>
     <File md5="78664d9404ecdc9da67238b4dbd23e1f" import="0">SQL/90_PhoneStealer_Inherit.sql</File>
-    <File md5="35120dc36a667fa0237e9271e8a94f07" import="0">SQL/91_PhoneStealer_Core.sql</File>
-    <File md5="85ad3321af7981641547b9632c2832f7" import="0">SQL/92_PhoneStealer_Text.sql</File>
-    <File md5="6f57bab66b122c2c55a87e77d004a289" import="0">UI/TrentPhoneStealer_UI.lua</File>
-    <File md5="fbb4d488f58864e6e639060245eb4f33" import="0">UI/TrentPhoneStealer_UI.xml</File>
-    <File md5="7d885ae22faf25f4697baf81bf3007ba" import="0">UI/TrentSoftKitty_UI.lua</File>
-    <File md5="af7e0dacb293858781a8641006e23845" import="0">UI/TrentSoftKitty_UI.xml</File>
-    <File md5="3cc9b51ec2033241d5a7f986c717e670" import="0">UI/UnaCourtPanel.lua</File>
-    <File md5="99fc764dbd1ae42832bfe94683c5b16a" import="0">UI/UnaCourtPanel.xml</File>
+    <File md5="26966ad8aa696a38e300acdf3c215a67" import="0">SQL/91_PhoneStealer_Core.sql</File>
+    <File md5="e499c20ec6fddcee370e33c6e8210949" import="0">SQL/92_PhoneStealer_Text.sql</File>
+    <File md5="6e9ba8bcf4fc8f08d58d5a4d732c7211" import="0">UI/TrentMummysBoy_UI.lua</File>
+    <File md5="d1df40cac1594a74a292106c0ee4a7c7" import="0">UI/TrentMummysBoy_UI.xml</File>
+    <File md5="d821bd2bbf75ae5bacc9fee2b54f048e" import="0">UI/TrentPhoneStealer_UI.lua</File>
+    <File md5="064fe8f0060aee2cd76081bbb2f9fd26" import="0">UI/TrentPhoneStealer_UI.xml</File>
+    <File md5="97d5ab7e90e647a3944ebfc2bfeb0c20" import="0">UI/TrentSoftKitty_UI.lua</File>
+    <File md5="9735ca9bf9feae6913ea8863df2a5e81" import="0">UI/TrentSoftKitty_UI.xml</File>
+    <File md5="d87d7809701426403e3bc81f04f4549b" import="0">UI/UnaCourtPanel.lua</File>
+    <File md5="79bc256571441d45e2a475ea3cc793c1" import="0">UI/UnaCourtPanel.xml</File>
   </Files>
   <Actions>
     <OnModActivated>
@@ -359,6 +406,10 @@
       <UpdateDatabase>SQL/110_Wealthy_Inherit.sql</UpdateDatabase>
       <UpdateDatabase>SQL/111_Wealthy_Core.sql</UpdateDatabase>
       <UpdateDatabase>SQL/112_Wealthy_Text.sql</UpdateDatabase>
+      <UpdateDatabase>Art/MummysBoy/MummysBoyAtlases.xml</UpdateDatabase>
+      <UpdateDatabase>SQL/120_MummysBoy_Inherit.sql</UpdateDatabase>
+      <UpdateDatabase>SQL/121_MummysBoy_Core.sql</UpdateDatabase>
+      <UpdateDatabase>SQL/122_MummysBoy_Text.sql</UpdateDatabase>
     </OnModActivated>
   </Actions>
   <EntryPoints>
@@ -381,6 +432,10 @@
     <EntryPoint type="InGameUIAddin" file="Princedom/UI/PrincePanel.xml">
       <Name>Princedom Two Masters Panel</Name>
       <Description>Trent mastery, cooldown and adjacent target selection.</Description>
+    </EntryPoint>
+    <EntryPoint type="InGameUIAddin" file="UI/TrentMummysBoy_UI.xml">
+      <Name>Dinnertime!</Name>
+      <Description>The Sovereign Household of Trent empire action</Description>
     </EntryPoint>
   </EntryPoints>
 </Mod>

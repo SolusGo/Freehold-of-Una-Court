@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GameData>
+  <IconTextureAtlases>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ICON_ATLAS</Atlas><IconSize>256</IconSize><Filename>Art/MummysBoy/MummysBoyIcon256.dds</Filename><IconsPerRow>2</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_TABLE_ATLAS</Atlas><IconSize>256</IconSize><Filename>Art/MummysBoy/MummysBoyTable256.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ABILITY_ATLAS</Atlas><IconSize>256</IconSize><Filename>Art/MummysBoy/MummysBoyAbility256.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_PROMOTION_ATLAS</Atlas><IconSize>256</IconSize><Filename>Art/MummysBoy/MummysBoyPromotion256.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ICON_ATLAS</Atlas><IconSize>128</IconSize><Filename>Art/MummysBoy/MummysBoyIcon128.dds</Filename><IconsPerRow>2</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_TABLE_ATLAS</Atlas><IconSize>128</IconSize><Filename>Art/MummysBoy/MummysBoyTable128.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ABILITY_ATLAS</Atlas><IconSize>128</IconSize><Filename>Art/MummysBoy/MummysBoyAbility128.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_PROMOTION_ATLAS</Atlas><IconSize>128</IconSize><Filename>Art/MummysBoy/MummysBoyPromotion128.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ICON_ATLAS</Atlas><IconSize>80</IconSize><Filename>Art/MummysBoy/MummysBoyIcon80.dds</Filename><IconsPerRow>2</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_TABLE_ATLAS</Atlas><IconSize>80</IconSize><Filename>Art/MummysBoy/MummysBoyTable80.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ABILITY_ATLAS</Atlas><IconSize>80</IconSize><Filename>Art/MummysBoy/MummysBoyAbility80.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_PROMOTION_ATLAS</Atlas><IconSize>80</IconSize><Filename>Art/MummysBoy/MummysBoyPromotion80.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ICON_ATLAS</Atlas><IconSize>64</IconSize><Filename>Art/MummysBoy/MummysBoyIcon64.dds</Filename><IconsPerRow>2</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_TABLE_ATLAS</Atlas><IconSize>64</IconSize><Filename>Art/MummysBoy/MummysBoyTable64.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ABILITY_ATLAS</Atlas><IconSize>64</IconSize><Filename>Art/MummysBoy/MummysBoyAbility64.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_PROMOTION_ATLAS</Atlas><IconSize>64</IconSize><Filename>Art/MummysBoy/MummysBoyPromotion64.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ICON_ATLAS</Atlas><IconSize>45</IconSize><Filename>Art/MummysBoy/MummysBoyIcon45.dds</Filename><IconsPerRow>2</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_TABLE_ATLAS</Atlas><IconSize>45</IconSize><Filename>Art/MummysBoy/MummysBoyTable45.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ABILITY_ATLAS</Atlas><IconSize>45</IconSize><Filename>Art/MummysBoy/MummysBoyAbility45.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_PROMOTION_ATLAS</Atlas><IconSize>45</IconSize><Filename>Art/MummysBoy/MummysBoyPromotion45.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ICON_ATLAS</Atlas><IconSize>32</IconSize><Filename>Art/MummysBoy/MummysBoyIcon32.dds</Filename><IconsPerRow>2</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_TABLE_ATLAS</Atlas><IconSize>32</IconSize><Filename>Art/MummysBoy/MummysBoyTable32.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ABILITY_ATLAS</Atlas><IconSize>32</IconSize><Filename>Art/MummysBoy/MummysBoyAbility32.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_PROMOTION_ATLAS</Atlas><IconSize>32</IconSize><Filename>Art/MummysBoy/MummysBoyPromotion32.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>128</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha128.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>80</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha80.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>64</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha64.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>48</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha48.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>45</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha45.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>32</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha32.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>24</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha24.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+    <Row><Atlas>TRENT_MUMMYS_BOY_ALPHA_ATLAS</Atlas><IconSize>16</IconSize><Filename>Art/MummysBoy/MummysBoyAlpha16.dds</Filename><IconsPerRow>1</IconsPerRow><IconsPerColumn>1</IconsPerColumn></Row>
+  </IconTextureAtlases>
+</GameData>

@@ -4,7 +4,7 @@
 
 # 👑 Una Court Civilizations
 
-**Eight Trents. Eight ways to rule Una Court.**
+**Nine playable Trent civilizations**
 
 Loyal companions, stolen armies, questionable serenades, library exile, missing phones and remarkably generous Centrelink payments.
 
@@ -18,7 +18,7 @@ Loyal companions, stolen armies, questionable serenades, library exile, missing 
 
 ## Civilization roster
 
-All eight civilizations are selectable by a human player in the same mod. **AI opponent** indicates whether the civilization is enabled for AI selection in the current database.
+All nine civilizations are human-playable. The AI opponent column shows which civilizations can be selected as opponents.
 
 | Civilization | Playstyle | Signature ability | Unique content | AI opponent |
 | :--- | :--- | :--- | :--- | :---: |
@@ -30,6 +30,7 @@ All eight civilizations are selectable by a human player in the same mod. **AI o
 | 📱 **[Phone Stealer](#phone-stealer)** | Espionage & Capital growth | Spies steal one Phone per rival; the Stash supplies Science, Gold, Culture and Happiness at a diplomatic cost. | **Una Court Butler** (Worker) · **Centrelink** (Bank) | ✓ |
 | 👑 **[Princedom of Una Court](#princedom)** | Hero progression & tactical mastery | Develop Possession and Body Swap independently through **12 mastery stacks each**. One original body, one life. | **Trent Steinhauer** hero · **Fanfic Monument** (Monument) | ✓ |
 | 💰 **[Wealthy of Una Court](#wealthy)** | Gold, infrastructure & city-state alliances | Audit wealthy rivals for real Gold transfers, enjoy doubled Centrelink benefits and collect an era-scaled luxury allowance. | **Enhanced Centrelink** (Bank) · **3 Una Court** (Palace) | — |
+| 🍽️ **[Sovereign Household of Trent](#household)** | Military preservation, defense & growth | **Dinnertime!** recalls eligible units to the Capital, heals them and pauses their active duties through the feast. | **Centrelink** (Bank) · **The Dining Table!** (Granary) | ✓ |
 
 ### Your opening army
 
@@ -37,7 +38,7 @@ All eight civilizations are selectable by a human player in the same mod. **AI o
 | :--- | :--- | :--- |
 | Freehold & Dominion | Settler + their own **Trentrouls** in place of a Warrior | The original Trentrouls body's death collapses the empire, including during enemy control. |
 | Princedom | Settler + **Trent Steinhauer** in place of a Warrior | Trent's original body's death collapses the empire. Normal upgrades preserve his identity. |
-| Ultimate Possession, Soft Kitty, Library Exile, Phone Stealer & Wealthy | Normal Settler + Warrior | No irreplaceable hero or special collapse mechanic. |
+| Ultimate Possession, Soft Kitty, Library Exile, Phone Stealer, Wealthy & Household | Normal Settler + Warrior | No irreplaceable hero or special collapse mechanic. |
 
 > **Choose carefully:** borrowed bodies are expendable. The original bodies of Freehold, Dominion and Princedom heroes are not.
 
@@ -58,7 +59,7 @@ Requires **Civilization V: Brave New World on Windows** and the **Community Patc
    Documents\My Games\Sid Meier's Civilization 5\MODS\
    ```
 
-4. In the game's Mods menu, enable **The Freehold of Una Court (v 3)**. This retained mod name contains **all eight** civilizations.
+4. In the game's Mods menu, enable **The Freehold of Una Court (v 3)**. This retained mod name contains **all nine** civilizations.
 5. Start a **new game** and select your Trent. Avoid enabling a second installed copy of the collection.
 
 **ModBuddy alternative:** open `UnaCourt.civ5proj` and choose **Build → Build Solution**. ModBuddy is optional; plain-file packaging uses only Python's standard library. Pillow and Lupa are development dependencies, not requirements for packaging or playing.
@@ -299,6 +300,21 @@ See [Wealthy testing and implementation notes](WEALTHY_TESTING.md) for the compl
 
 </details>
 
+<a id="household"></a>
+<details>
+<summary><strong>🍽️ Sovereign Household of Trent</strong> — Trent, Mummy's Little Boy</summary>
+
+**Dinnertime!** recalls eligible units to your current Capital and nearby owned plots from anywhere on the map. Recalled units immediately recover to full Health and can defend themselves during the feast. Active duties resume after two turns, counting the turn of recall. A Dining Table in your Capital reduces the feast to one turn.
+
+The cooldown is **5 / 7 / 10 / 20 turns** on Quick, Standard, Epic and Marathon. It starts if at least one unit returns. The ability needs a Capital. Units without a legal slot stay where they are.
+
+- **Centrelink** shares the Freehold's Bank replacement, including **+1 local Happiness**.
+- **The Dining Table!** inherits the Granary and adds **+1 Food** in each city. Its feast reduction applies only in the current Capital.
+
+See the [Household implementation and test checklist](MUMMYS_BOY_TESTING.md) for naval and air placement, save behavior and AI decisions.
+
+</details>
+
 ## Compatibility
 
 | Area | Current support |
@@ -345,6 +361,7 @@ Run commands from the repository root. Packaging needs only Python 3.9+; art too
 | Phone Stealer | `python Tools/validate_phone_stealer.py` | `python Tools/test_phone_stealer.py` |
 | Princedom | `python Tools/validate_princedom.py` | `python Tools/test_princedom.py` |
 | Wealthy | `python Tools/validate_wealthy.py` | `python Tools/test_wealthy.py` |
+| Household | `python Tools/validate_mummys_boy.py` | `python Tools/test_mummys_boy.py` |
 
 **Reproducible assets:** `Tools/build_soft_kitty_art.py`, `Tools/build_library_exile_art.py`, `Tools/build_phone_stealer_art.py`, `Tools/build_princedom_art.py` and `Tools/build_wealthy_art.py` rebuild their respective artwork. Source images and prompts are retained in `Art/Source/`; Princedom's guide documents its reused artwork and generated glyphs. Corresponding inheritance builders are also in `Tools/`.
 

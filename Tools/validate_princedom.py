@@ -98,8 +98,8 @@ def validate_assets_and_wiring():
     loader=(ROOT/'Lua/UnaCourtLoader.lua').read_text(encoding='utf-8')
     assert 'UnaInclude("PrinceMain.lua")' in loader
     assert len(listed)==len(mod.findall('./Files/File'))
-    assert len(mod.findall('./EntryPoints/EntryPoint'))==5
-    print('PASS: DDS mipmaps, transparency, XML, exact manifest hashes, 5 UI contexts and event-driven panel')
+    assert sum(n.get('file')=='Princedom/UI/PrincePanel.xml' for n in mod.findall('./EntryPoints/EntryPoint'))==1
+    print('PASS: DDS mipmaps, transparency, XML, exact manifest hashes and Princedom panel registration')
 
 
 if __name__=='__main__':

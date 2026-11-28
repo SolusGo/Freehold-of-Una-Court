@@ -127,7 +127,7 @@ def dry_run(baseline_db=None,cp_root=DEFAULT_CP):
     for action in actions[actions.index('SQL/110_Wealthy_Inherit.sql'):]:
         if action.endswith('.sql'):db2.executescript((ROOT/action).read_text(encoding='utf-8'))
     check_buildings(db2)
-    print('PASS: all manifest SQL, eight civilizations, human-only flags, ordinary starts, Bank/Palace replacements')
+    print('PASS: all manifest SQL, Wealthy identity and AI flag, ordinary starts, Bank/Palace replacements')
     print('PASS: every pre-existing DB row preserved (apart from explicitly enabled CP event options)')
     print('PASS: full Palace inheritance; positive-only Centrelink doubling; costs/prerequisites/negative effects retained')
     print('PASS: eight hidden total Palace tiers, Ancient/Medieval/Information +1/+2, +3/+6, +8/+16')
@@ -157,7 +157,8 @@ def assets():
         with Image.open(path) as im:
             assert im.size==(size,size)
             assert im.convert('RGBA').getchannel('A').getextrema()==(0,255)
-    assert len(mod.findall('./EntryPoints/EntryPoint'))==5
+    project_entries=[n.text for n in project.findall('.//m:ModContent/m:Content/m:FileName',ns)]
+    assert [n.get('file') for n in mod.findall('./EntryPoints/EntryPoint')]==project_entries
     assert 'UnaInclude("TrentWealthy_Gameplay.lua")' in (ROOT/'Lua/UnaCourtLoader.lua').read_text()
     assert files['Lua/TrentWealthy_Gameplay.lua']['import']=='1'
     print(f'PASS: {len(files)} exact manifest hashes, matching project/actions, DDS transparency/mipmaps, loader and unchanged GUID/version')
